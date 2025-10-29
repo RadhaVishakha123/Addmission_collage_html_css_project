@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>About page</title>
+    <link rel="icon" type="image/png" href="images.png">
+     <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
+    <style>
+       
+   .hero {
+      background: linear-gradient(rgba(75,0,130,0.7), rgba(75,0,130,0.7)), url("https://upload.wikimedia.org/wikipedia/commons/4/45/Mumbai_University_Convocation_Hall.jpg");
+      background-size: cover;
+      background-position: center;
+      color: white;;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+
+    /* Cards */
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 40px auto;
+      max-width: 1100px;
+      gap: 20px;
+    }
+    .card {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      color: rgb(245, 221, 245);
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 15px;
+      color: #bcb0b0;
+    }
+
+    
+    /* Slider container */
+.slider-container {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    margin: 50px auto;
+    overflow: hidden;
+}
+
+/* Slider track */
+.slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.5s ease;
+}
+
+/* Each slide */
+.slide {
+    flex: 0 0 150px; /* side slides smaller */
+    margin: 0 -60px; /* overlap for side slides */
+    transition: all 0.5s ease;
+    filter: blur(4px);
+    opacity: 0.5;
+    transform: scale(0.8);
+    z-index: 1;
+    border-radius: 4%; /* make slide circular */
+    overflow: hidden;
+}
+
+/* Active slide */
+.slide.active {
+    flex: 0 0 550px; /* center bigger */
+    margin: 0;
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1);
+    z-index: 2;
+    border-radius: 4%; /* keep active circular */
+}
+
+/* Slide image */
+.slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 4%; /* make image circular */
+}
+
+/* Next/Prev buttons */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.4);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 4%;
+    z-index: 5;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.7);
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+    </style>
+</head>
+<body>
+    <div>
+        <div id="header"></div>
+        
+  <div class="hero">
+    <h1>Mumbai University Admissions</h1>
+    <p>Gateway to higher education and opportunities</p>
+  </div>
+
+  <!-- Info Cards -->
+  <section class="cards">
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>To provide a smooth, fair, and transparent admission process for all students.</p>
+    </div>
+    <div class="card">
+      <h3>Programs</h3>
+      <p>UG, PG, and PhD programs across Arts, Science, Commerce, Engineering, and more.</p>
+    </div>
+    <div class="card">
+      <h3>Why Mumbai University?</h3>
+      <p>One of India’s oldest universities with world-class faculty and campus life.</p>
+    </div>
+  </section>
+  <section class="slideimg">
+            <div class="slider-container">
+  <button class="prev">&#10094;</button>
+  <div class="slider">
+    <div class="slide active"><img src="collage1.jpg" alt="Collage 1"></div>
+    <div class="slide"><img src="collage2.jpg" alt="Collage 2"></div>
+    <div class="slide"><img src="collage3.avif" alt="Collage 3"></div>
+    <div class="slide"><img src="collage1.jpg" alt="Collage 4"></div>
+    <div class="slide"><img src="collage2.jpg" alt="Collage 5"></div>
+  </div>
+  <button class="next">&#10095;</button>
+</div>
+
+        </section>
+    </div>
+    <script>
+      fetch("header.html")
+  .then(response => response.text())
+  .then(data => document.getElementById("header").innerHTML = data);
+fetch("footer.html")
+  .then(response => response.text())
+  .then(data => document.getElementById("footer").innerHTML = data);
+        const  slides=document.querySelectorAll('.slide');
+        const nextBtn = document.querySelector('.next');
+        const prevBtn = document.querySelector('.prev');
+        let current=0;
+        // setInterval(() => {
+        //     current=(current+1)%slides.length;
+        //     showslide(current);
+
+        // }, 3000);
+        nextBtn.addEventListener('click',()=>{
+            showslide(current+1);
+
+        })
+        prevBtn.addEventListener('click',()=>{
+            
+            showslide(current-1);
+        })
+
+        function showslide(index){
+            slides.forEach((slide,i)=>{
+                slide.classList.remove('active');
+            });
+                if(index>=slides.length) current=0;
+                else if(index<0){
+                    current=slides.length-1;
+                } 
+                else{
+                    current=index
+
+                }
+                slides[current].classList.add('active');
+
+        }
+    </script>
+</div>
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="headerlinkhighlight.js"></script>
+
+</body>
+</html>

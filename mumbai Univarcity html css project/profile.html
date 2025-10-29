@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mumbai University Admission</title>
+  <link rel="icon" type="image/png" href="images.png">
+   <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
+  <style>
+    
+    /* Layout for About + Form */
+    .main-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 20px;
+      gap: 30px;
+    }
+
+    .left-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .left-text h1 {
+     font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    text-shadow: 0px 0px 40px rgb(12 26 226 / 60%);
+    color: #4b0082;;
+    }
+    .left-text p {
+      font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-shadow: 11px 6px 4px rgb(4 39 227 / 50%);
+    color: white;
+    
+    }
+
+    /* Form */
+    #d1 {
+      flex: 1;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 25px;
+      
+      border-radius: 14px;
+      box-shadow: 0px 0px 100px rgba(64, 9, 229, 0.3);
+    }
+    .row1 {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+    }
+    label {
+      width: 120px;
+      font-size: 15px;
+      font-weight: bold;
+      color:white;
+    }
+    input, select {
+      flex: 1;
+      padding: 8px;
+      border: 2px solid #bbb;
+      border-radius: 6px;
+      background: #f9f9f9;
+      transition: 0.3s;
+    }
+    input:focus, select:focus {
+      border-color: purple;
+      box-shadow: 0 0 5px purple;
+      outline: none;
+    }
+    .row2 {
+      margin-top: 20px;
+      text-align: center;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #574bff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #574bff;
+    }
+
+    /* Hobby & Gender */
+    #gen label, .l1 {
+      font-weight: normal;
+      font-size: 14px;
+    }
+    .hobby-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      accent-color: purple;
+    }
+   
+
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+
+  <section class="main-section">
+    <!-- Left Side -->
+    <div class="left-text">
+      <h1>Join <span class="highlight">Mumbai University</span> Today</h1>
+      <p>Apply for Undergraduate and Postgraduate programs across Arts, Science, Commerce, Engineering, and Law.</p>
+      <p>Fill the form and start your journey to higher education with <span class="highlight">MU Admission Cell</span>.</p>
+    </div>
+
+    <!-- Right Side (Form) -->
+    <div id="d1">
+      <form action="#" method="post">
+        <div class="row1">
+          <label>Name</label>
+          <input type="text" name="name" required>
+        </div>
+        <div class="row1">
+          <label>Email</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="row1">
+          <label>Contact No.</label>
+          <input type="text" name="contact" required>
+        </div>
+        <div class="row1">
+          <label>College</label>
+          <select name="college" required>
+            <option value="">Select College</option>
+            <option value="sci">Science College</option>
+            <option value="arts">Arts College</option>
+            <option value="commerce">Commerce College</option>
+            <option value="eng">Engineering College</option>
+            <option value="law">Law College</option>
+          </select>
+        </div>
+        <div class="row1">
+          <label>Course</label>
+          <select name="course" required>
+            <option value="bsc">B.Sc</option>
+            <option value="it">IT</option>
+            <option value="bba">BBA</option>
+            <option value="bcom">B.Com</option>
+          </select>
+        </div>
+        <div class="row1">
+          <label>Gender</label>
+          <div id="gen">
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+          </div>
+        </div>
+        <div class="row1">
+          <label>Hobby</label>
+          <div class="hobby-group">
+            <label class="l1"><input type="checkbox" name="dancing"> Dancing</label>
+            <label class="l1"><input type="checkbox" name="cooking"> Cooking</label>
+            <label class="l1"><input type="checkbox" name="painting"> Painting</label>
+            <label class="l1"><input type="checkbox" name="singing"> Singing</label>
+          </div>
+        </div>
+        <div class="row2">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <div id="footer"></div>
+<script src="headerlinkhighlight.js">  
+</script>
+
+</body>
+</html>

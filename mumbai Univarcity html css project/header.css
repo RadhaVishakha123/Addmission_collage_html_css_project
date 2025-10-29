@@ -1,0 +1,75 @@
+body{
+            margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    /* background-color: #ece2e200; */
+    background: url("wallpaper2.jpg") no-repeat center center fixed;
+    background-size: cover;
+        }
+        header{
+            position: sticky;   /* keeps header fixed on top */
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  
+  
+
+        }
+        nav{
+            display: flex;
+    align-items: center;
+        }
+        nav, ul{
+            display: flex
+;
+    justify-content: space-between;
+    gap: 49px;
+    list-style: none;
+        }
+        nav,a{
+            text-decoration: none;
+    color: rgb(239, 239, 239);
+    font-family: none;
+    font-size: large;
+    padding-top: 11px;
+        }
+    .nav-links a:hover {
+  color: #4906f2;  /* Highlight on hover */
+}
+.active1 {
+      
+      color: rgb(246, 179, 246);
+      font-weight: bold;
+} 
+    #logoimg{
+            width: 45px;
+    margin-right: 95px;
+    padding: 18px;
+    border-radius: 50%;
+    box-shadow: 0 0 11px #0000e1;
+    border: 1px solid;
+        }
+
+        .auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.auth-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: #fff;
+  color: #6c63ff;
+}
+
+.login-btn:hover {
+  background: #ddd;
+}

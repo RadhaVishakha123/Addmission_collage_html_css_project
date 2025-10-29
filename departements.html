@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Departments - Mumbai University</title>
+  <link rel="icon" type="image/png" href="images.png">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
+  <style>
+
+    .departments-section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .departments-section h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #4b0082;
+      text-shadow: 0px 0px 40px blue;
+    }
+
+    .departments-section p {
+      font-size: 18px;
+      margin-bottom: 40px;
+      color: #b8b4b4;
+      text-shadow: 0px 0px 40px blue;
+    }
+
+    /* Grid for department cards */
+    .departments-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Department card style */
+    .department-card {
+      background:rgba(0, 0, 0, 0.5);
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .department-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .department-card img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 15px;
+    }
+
+    .department-card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #fdfdfd;
+    }
+
+    .department-card p {
+      font-size: 15px;
+      color: #bab1b1;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .department-card button {
+      background: #6c63ff;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s;
+  
+    }
+
+    .department-card button:hover {
+      transform: translateY(-5px); /* small lift effect */
+      background:#574bff;
+    }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+
+  <section class="departments-section">
+    <h2>Departments at Mumbai University</h2>
+    <p>Explore different faculties and academic divisions available for admissions.</p>
+
+    <div class="departments-grid">
+      <!-- Science -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/physics.png" alt="Science">
+        <h3>Science & Technology</h3>
+        <p>Physics, Chemistry, Mathematics, Computer Science, Biotechnology and more.</p>
+        <button>Explore</button>
+      </div>
+
+      <!-- Commerce -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/economic-improvement.png" alt="Commerce">
+        <h3>Commerce & Management</h3>
+        <p>Accountancy, Business Studies, Management, Banking & Finance.</p>
+        <button>Explore</button>
+      </div>
+
+      <!-- Arts -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/theatre-mask.png" alt="Arts">
+        <h3>Arts</h3>
+        <p>History, Economics, Political Science, Psychology, Sociology, Literature.</p>
+        <button>Explore</button>
+      </div>
+
+      <!-- Law -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/scales.png" alt="Law">
+        <h3>Law</h3>
+        <p>Constitutional Law, Criminal Law, Corporate Law, International Law.</p>
+        <button>Explore</button>
+      </div>
+
+      <!-- Engineering -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/engineering.png" alt="Engineering">
+        <h3>Engineering</h3>
+        <p>Mechanical, Civil, Computer Engineering, IT, Electronics, Electrical.</p>
+        <button>Explore</button>
+      </div>
+
+      <!-- Medicine -->
+      <div class="department-card">
+        <img src="https://img.icons8.com/color/96/hospital-room.png" alt="Medicine">
+        <h3>Medicine & Pharmacy</h3>
+        <p>MBBS, Dentistry, Pharmacy, Nursing, and Health Sciences programs.</p>
+        <button>Explore</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer"></div>
+
+  <script src="headerlinkhighlight.js">
+    
+  </script>
+</body>
+</html>

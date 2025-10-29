@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Area</title>
+    <link rel="icon" type="image/png" href="images.png">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: oldlace;
+            margin: 0;
+            height: 100vh;
+        }
+        
+        
+
+        div {
+            display: flex;
+            flex-direction: column;
+            border: 3px solid #d7d7d8;
+            border-radius: 16px;
+            align-items: center;
+            width: 399px;
+            height: 489px;
+            box-shadow: 5px 2px 2px #d7d7d8;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 3px solid #d7d7d8;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+        <p style="    text-align: center;
+    font-size: 150%;
+    font-family: fantasy;">Mapping Area</p>
+        <div>
+            <img src="demo1.jpeg" alt="loadding....." usemap="#mapname">
+            <map name="mapname">
+                <area shape="poly" coords="396, 2053,1362, 2461,942, 246,18, 1248,2064, 1368,1158, 1056" href="demo1.jpeg" alt="Laptop">
+                <area shape="rect" coords="2088,2005,2094,2827"
+                    href="https://www.britannica.com/technology/mobile-telephone" alt="phone">
+                <area shape="circle" coords="2496,1302,252" href="https://en.wikipedia.org/wiki/Coffeehouse"
+                    alt="coffee">
+            </map>
+        </div>
+    </div>
+</body>
+
+</html>

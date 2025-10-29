@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+    <link rel="icon" type="image/png" href="images.png">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="UnivarcitySection.css">
+    <style>
+        
+/* Hero section covers full screen height */
+.hero {
+  margin-top: 150px;
+  margin-bottom: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: left;
+  position: relative;
+}
+
+/* Flexbox: text left, form right */
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 1200px;
+}
+
+/* Left text */
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  text-shadow: 0px 0px 40px blue;
+}
+
+.hero-text p {
+  text-shadow: 11px 6px 4px rgb(4 39 227 / 50%);
+    font-size: larger;
+    font-family: -webkit-body;
+}
+
+/* Right login box */
+.login-box {
+  background: rgba(0, 0, 0, 0.5); /* transparent black */
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.login-box h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background:#574bff;
+}
+/* Hide form by default */
+.hidden {
+  display: none;
+}
+
+.toggle {
+  margin-top: 15px;
+  color: #f1f1f1;
+  cursor: pointer;
+  font-size: 14px;
+}
+.active-form {
+  border: 2px solid ;
+  box-shadow: 0 0 20px rgba(2, 22, 238, 0.7);
+  transition: 0.3s;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <div>
+      <div id="header"></div>
+        
+        <section class="hero">
+  <div class="hero-content">
+    <!-- Left side text -->
+    <div class="hero-text">
+      <h1>Welcome to Mumbai University Admissions</h1>
+      <p>🎓 Find your dream college with Mumbai University</p>
+    </div>
+
+    <!-- Right side login form -->
+    <!-- Right side login/signup box -->
+<div class="login-box" id="Userform">
+
+  <!-- Login Form -->
+  <div id="loginForm">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+    <div class="toggle" onclick="showSignup()">Don’t have an account? Sign Up</div>
+  </div>
+
+  <!-- Signup Form -->
+  <div id="signupForm" class="hidden">
+    <h2>Sign Up</h2>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <input type="password" placeholder="Confirm Password">
+    <button>Sign Up</button>
+    <div class="toggle" onclick="showLogin()">Already have an account? Login</div>
+  </div>
+
+</div>
+
+  </div>
+</section>
+<section class="universities">
+  <h2>Top Colleges of Mumbai University</h2>
+  <div class="university-list">
+    
+    <div class="university-card">
+      <img src="collage1.jpg" alt="St. Xavier's College">
+     <p><a href="https://xaviers.ac/">St. Xavier's College</a></p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage2.jpg" alt="K. J. Somaiya College">
+      <p><a href="https://kjsac.somaiya.edu.in/en">K. J. Somaiya College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage3.avif" alt="HR College">
+      <p><a href="https://www.hrcollege.edu/"></a><p>HR College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage2.jpg" alt="Narsee Monjee College">
+      <p><a href="https://nmcollege.in/">Narsee Monjee College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage3.avif" alt="Sophia College">
+      <p><a href="https://sahyogcollege.com/">Sophia College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage1.jpg" alt="Jai Hind College">
+      <p><a href="https://vpmrzshahcollege.edu.in/">Jai Hind College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage4.webp" alt="Wilson College">
+      <p><a href="https://vazecollege.net/">Kelkar College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage5.jpeg" alt="SIES College">
+      <p><a href="https://sahyogcollege.com/">Sahyog College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage1.jpg" alt="Sydenham College">
+      <p><a href="https://vpmrzshahcollege.edu.in/">Sydenham College</p>
+    </div>
+
+    <div class="university-card">
+      <img src="collage2.jpg" alt="Ruia College">
+      <p><a href="https://sahyogcollege.com/">Ramnarain Ruia College</p>
+    </div>
+
+  </div>
+</section>
+
+
+<div id="footer"></div>
+<script src="headerlinkhighlight.js">
+</script>
+</body>
+</html>

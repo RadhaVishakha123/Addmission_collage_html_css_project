@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events & News - Mumbai University</title>
+<link rel="icon" type="image/png" href="images.png">
+<link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="footer.css">
+<style>
+
+/* Section styling */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Section headings */
+section h3 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #ebeef1;
+    text-shadow: 0px 0px 30px blue;
+}
+
+/* Cards container */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Single card */
+.card {
+    background:  rgba(0, 0, 0, 0.5);;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 0px 15px rgba(48, 5, 241, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translatey(-5px);
+} 
+
+/* Card image */
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    box-shadow:0px 0px 60px #1606fb;
+}
+
+/* Card content */
+.card-content {
+    padding: 15px;
+}
+
+.card-content h4 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #f0e3f8;
+}
+
+/* Apply button */
+.card-content button {
+    padding: 10px 20px;
+    background: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-content button:hover {
+    background: #574bff;
+}
+</style>
+</head>
+<body>
+
+<div id="header"></div>
+
+<!-- Admission Updates Section -->
+<section>
+  <h3>Admission Available Colleges</h3>
+  <div class="cards-container">
+    <div class="card">
+      <img src="collage1.jpg" alt="Mumbai University">
+      <div class="card-content">
+        <h4>Mumbai University</h4>
+        <button>Apply Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="collage4.webp" alt="Harvard University">
+      <div class="card-content">
+        <h4>Harvard University</h4>
+        <button>Apply Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="collage5.jpeg" alt="Stanford University">
+      <div class="card-content">
+        <h4>Stanford University</h4>
+        <button>Apply Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Workshops Section -->
+<section>
+  <h3>Upcoming Workshops</h3>
+  <div class="cards-container">
+    <div class="card">
+      <img src="Webinar1.jpg" alt="Workshop">
+      <div class="card-content">
+        <h4>Career Guidance Workshop</h4>
+        <button>Register</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="webinner2.jpeg" alt="Workshop">
+      <div class="card-content">
+        <h4>Engineering Seminar</h4>
+        <button>Register</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Scholarship Announcements Section -->
+<section>
+  <h3>Scholarship Announcements</h3>
+  <div class="cards-container">
+    <div class="card">
+      <img src="sh.jpeg" alt="Scholarship">
+      <div class="card-content">
+        <h4>Merit Scholarship 2025</h4>
+        <button>Apply Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Scholarship">
+      <div class="card-content">
+        <h4>Arts & Science Scholarship</h4>
+        <button>Apply Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+
+<script src="headerlinkhighlight.js">
+</script>
+
+</body>
+</html>
